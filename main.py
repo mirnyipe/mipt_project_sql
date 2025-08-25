@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 import argparse
 from py_scripts.db import init_db, load_dim_scd1_from_public, print_connection_info
 from py_scripts.io import process_inbox_and_build_reports, build_missing_reports
